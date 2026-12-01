@@ -8,6 +8,7 @@ og_image: assets/img/posts/18/cover.jpg
 ---
 
 <br>
+
 <div markdown=1 class="sx-center">
 <a href="/assets/img/posts/18/cover.jpg" data-lity>
   <img src="/assets/img/posts/18/cover.jpg" style="width:600px" />
